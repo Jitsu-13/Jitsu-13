@@ -5,6 +5,8 @@
 <p align="center">
   <a href="https://biosy.in/"><b>Biosy AI ↗</b></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/yadav-sujit-vijayee/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
+  <a href="https://jitsu-13.github.io/"><b>Portfolio</b></a> &nbsp; · &nbsp;
+  <a href="https://jitsu-13.github.io/assets/Sujit_Yadav_Resume.pdf"><b>Resume</b></a> &nbsp; · &nbsp;
   <a href="mailto:sujit.v.yadav@gmail.com"><b>Let's talk</b></a>
 </p>
 
@@ -26,7 +28,7 @@ My work connects the whole product: **document ingestion and OCR → health time
 
 ## Selected code
 
-Public implementations and experiments that reflect the work I'm interested in today.
+Most of my day-to-day engineering happens in company repositories. The projects below are public implementations and experiments that reflect the work I'm interested in today.
 
 | Project | What to look at |
 | :--- | :--- |
