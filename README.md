@@ -8,6 +8,8 @@
   <a href="mailto:sujit.v.yadav@gmail.com"><b>Let's talk</b></a>
 </p>
 
+<img align="right" src="assets/profile-photo.png" width="150" alt="Sujit Yadav" />
+
 I like problems where the data is messy, the workflow is complicated, and getting the details right matters.
 
 I'm the **co-founder of Biosy AI**, a **founding engineer at eSphere / Cotelligent (TechDemocracy)**, and previously a **founding engineer at Done Deal**. My path started in mechanical engineering at **IIT Patna**, took me through an energy startup, and led to building software and AI products from the ground up.
