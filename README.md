@@ -1,83 +1,66 @@
-# Sujit Yadav
+<p align="center">
+  <img src="assets/profile-header.svg" width="100%" alt="Sujit Yadav — Co-founder, Biosy AI. Founding Engineer. Building AI for the messy parts of the real world." />
+</p>
 
-**Co-founder, [Biosy AI](https://biosy.in/) · Founding Engineer · Applied AI & Backend Systems**
+<p align="center">
+  <a href="https://biosy.in/"><b>Biosy AI ↗</b></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/yadav-sujit-vijayee/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
+  <a href="mailto:sujit.v.yadav@gmail.com"><b>Let's talk</b></a>
+</p>
 
-I build products that turn fragmented information into something people can understand and use. My work spans family health records, enterprise identity and access, and M&A workflows—from data ingestion and backend architecture to AI features and evaluation.
+I like problems where the data is messy, the workflow is complicated, and getting the details right matters.
 
-I'm a mechanical engineering graduate from **IIT Patna**, a startup builder, and a hands-on engineer. Today, I'm co-founding **Biosy AI** and building enterprise AI systems at **eSphere / Cotelligent (TechDemocracy)**. Previously, I was a founding engineer at **Done Deal**.
+I'm the **co-founder of Biosy AI**, a **founding engineer at eSphere / Cotelligent (TechDemocracy)**, and previously a **founding engineer at Done Deal**. My path started in mechanical engineering at **IIT Patna**, took me through an energy startup, and led to building software and AI products from the ground up.
 
-[Explore Biosy AI](https://biosy.in/) · [Portfolio](https://jitsu-13.github.io/) · [LinkedIn](https://www.linkedin.com/in/yadav-sujit-vijayee/) · [Email](mailto:sujit.v.yadav@gmail.com)
+## Building now: Biosy AI
 
-## What I'm building
+**Your health history. Organized. Understood. Yours.**
 
-### Biosy AI — health records that families can use
-**Co-founder**
+A parent's medical history shouldn't be a search through paper folders and WhatsApp messages. We're building **[Biosy AI](https://biosy.in/)** to help families bring their records together and make sense of them.
 
-A parent's medical history can be scattered across prescriptions, lab reports, hospital visits, and messages. We're building Biosy to help families bring that history together and understand it.
+My work connects the whole product: **document ingestion and OCR → health timelines → document-grounded assistance in Hindi and English**, alongside family profiles, reminders, and an emergency health card.
 
-My engineering work spans document ingestion and OCR, health timelines, document-grounded AI assistance in Hindi and English, family profiles, reminders, and an emergency health card. The product brings together a mobile experience, backend services, background processing, and cloud infrastructure.
+**The engineering question that interests me:** how do you give someone useful context from years of records, while keeping the answer traceable to its source?
 
-**Technical focus:** Python · FastAPI · PostgreSQL · Celery · Redis · AWS · React Native · retrieval-augmented generation
+## Selected code
 
-[Visit Biosy AI →](https://biosy.in/)
+Public implementations and experiments that reflect the work I'm interested in today.
 
-### eSphere / Cotelligent — making enterprise access understandable
-**Founding Engineer · 2025–present · Cotelligent, a TechDemocracy company**
+| Project | What to look at |
+| :--- | :--- |
+| **[Code Review Agent ↗](https://github.com/Jitsu-13/Code-Review-Agent)** | A GitHub PR review workflow with separate style, bug, performance, and best-practice analysis stages. **FastAPI · LangGraph · Celery · Redis · OpenAI / Ollama** |
+| **[PDF Generation Microservice ↗](https://github.com/Jitsu-13/TranZact_Assignment)** | An engineering assignment exploring bulk document generation, chunked rendering, background jobs, and tamper-evident hashes. Includes [design decisions](https://github.com/Jitsu-13/TranZact_Assignment/blob/main/Approach.md) and tests. **Flask · Playwright · Celery · Redis** |
+| **[Context-Aware Retrieval Engine ↗](https://github.com/Jitsu-13/sujit_teleport_assignment)** | A local retrieval experiment comparing raw vector search with mocked query expansion. Includes a benchmark report and tests. **Python · FAISS · sentence-transformers** |
 
-Enterprise permissions are difficult to interpret across systems. I build services that normalize identity and entitlement data, explain access in plain language, and surface risk for the people requesting, approving, and reviewing it.
+## Where I've built
 
-- Built GenAI enrichment for identity and permission data, with evaluation datasets, prompt versioning, and regression checks.
-- Designed explainable risk scoring across permissions, entitlements, and users, including segregation-of-duties conflicts, dormancy, and anomalies.
-- Built ingestion and connector infrastructure to bring different enterprise systems into a unified schema.
-- Worked across batch processing, caching, event-driven services, monitoring, and release workflows.
+**eSphere / Cotelligent · Founding Engineer · 2025–present**  
+Turning enterprise identity and permission data into understandable access narratives and explainable risk signals. My work spans GenAI evaluation, entitlement modeling, ingestion connectors, and production backend services.
 
-**Technical focus:** Java · Spring Boot / Spring Batch · Python · RAG · evaluation · Kafka · Redis
+**Done Deal · Founding Engineer · 2023–2025**  
+Built AI and backend capabilities across the M&A workflow: buyer–seller matching with vector search, document processing, transcription and summarization, and services for deal progression and secure sharing.
 
-### Done Deal — software for the M&A workflow
-**Founding Engineer · 2023–2025**
+## What holds my attention
 
-Built backend and AI capabilities for a platform connecting buyers and sellers of businesses.
+- **AI that can show its work.** Retrieval, source grounding, evaluation datasets, and feedback loops.
+- **Agents that can recover.** Tool use, context management, observability, and handling failures.
+- **Products people can actually use.** Family healthcare, Indian languages, and the constraints of everyday workflows.
+- **Ownership from idea to operation.** Product decisions, APIs, data models, background jobs, and deployment.
 
-- Developed buyer–seller matching using vector search and business information.
-- Built transcription, summarization, and document-processing workflows for deal information.
-- Delivered backend services for deal progression, access control, and secure document sharing.
+<details>
+<summary><b>My engineering toolkit</b></summary>
 
-**Technical focus:** Java · Spring Boot · Hibernate · MySQL · vector search · AWS
-
-*These are summaries of my product and engineering contributions. Employer source code and customer data are not published here.*
-
-## How I approach engineering
-
-I like owning the full path from a user's problem to a working system: defining the workflow, modeling the data, shipping the backend, and checking how the product behaves in practice.
-
-For AI features, I work on the surrounding engineering as well as the model: retrieval, context, evaluation datasets, feedback, observability, and failure handling. My current learning focus is **agent harnesses, evaluations, and reliable tool use**.
-
-## Tools I work with
-
-| Area | Tools |
-| --- | --- |
+| Layer | Tools |
+| :--- | :--- |
+| AI & agents | LangChain, LangGraph, CrewAI, RAG, fine-tuning, evaluation |
 | Backend | Python, Java, FastAPI, Flask, Spring Boot, Spring Batch |
-| AI systems | RAG, LangChain, LangGraph, CrewAI, OpenAI APIs, fine-tuning, evaluation |
 | Data | PostgreSQL, MySQL, MongoDB, Redis, Milvus, Pinecone, Chroma |
 | Infrastructure | AWS, GCP, Docker, Kubernetes, Kafka, Celery, CI/CD |
-| Product interfaces | React, React Native |
+| Interfaces | React, React Native |
 
-## Earlier work & background
+</details>
 
-Before software and AI, I co-founded an energy startup and worked on battery monitoring and telemetry. That experience continues to shape how I think about products, field constraints, and end-to-end ownership.
+---
 
-**B.Tech, Mechanical Engineering — IIT Patna, 2016–2020**
-
-My public repositories also include earlier projects from my transition into software:
-
-- [COVID-19 vaccination management API](https://github.com/Jitsu-13/Covid-19-Management-System) — Java and Spring Boot.
-- [Trip management API](https://github.com/Jitsu-13/Trip_Management_Rest_API) — backend workflows and data modeling.
-- [Auction management system](https://github.com/Jitsu-13/Auction_Management_System) — Java, JDBC, and MySQL.
-
-Outside work: cycling, badminton, table tennis, and hiking.
-
-## Let's connect
-
-I'm interested in applied AI, useful products for emerging markets, and working with people who enjoy building from the ground up.
-
-**[LinkedIn](https://www.linkedin.com/in/yadav-sujit-vijayee/) · [sujit.v.yadav@gmail.com](mailto:sujit.v.yadav@gmail.com)**
+**Building something in applied AI or healthcare?**  
+I'd like to compare notes. [Connect on LinkedIn](https://www.linkedin.com/in/yadav-sujit-vijayee/) or [send me an email](mailto:sujit.v.yadav@gmail.com).
