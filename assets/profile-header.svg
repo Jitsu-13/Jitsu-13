@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Sujit Yadav — Co-founder, Biosy AI. Founding Engineer.</title>
+<desc id="desc">Building AI for the messy parts of the real world. IIT Patna. Applied AI and backend systems.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1927"/><stop offset="1" stop-color="#163a3e"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#b4e6d7" stroke-opacity=".06"/></pattern></defs>
+<rect width="1200" height="340" rx="18" fill="url(#bg)"/><rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+<circle cx="1060" cy="165" r="113" fill="none" stroke="#9ce5cc" stroke-opacity=".16"/><circle cx="1060" cy="165" r="80" fill="none" stroke="#9ce5cc" stroke-opacity=".12"/>
+<circle cx="1060" cy="52" r="5" fill="#c7ef8b"/><circle cx="947" cy="165" r="4" fill="#75d5bc"/>
+<text x="1060" y="186" text-anchor="middle" font-family="Arial,sans-serif" font-size="59" font-weight="700" fill="#c7ef8b">0 → 1</text>
+<rect x="54" y="48" width="5" height="22" rx="2" fill="#c7ef8b"/>
+<text x="74" y="65" font-family="Arial,sans-serif" font-size="15" letter-spacing="2" fill="#a6c9c5">CO-FOUNDER, BIOSY AI · FOUNDING ENGINEER</text>
+<text x="54" y="145" font-family="Arial,sans-serif" font-size="64" font-weight="700" letter-spacing="-2" fill="#f4f8f4">Sujit Yadav</text>
+<text x="56" y="202" font-family="Arial,sans-serif" font-size="27" fill="#d4e6e1">Building AI for the messy parts of the real world.</text>
+<path d="M56 245H865" stroke="#8ab5ad" stroke-opacity=".25"/>
+<text x="56" y="284" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" fill="#a6c9c5">IIT PATNA</text>
+<text x="225" y="284" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" fill="#a6c9c5">APPLIED AI</text>
+<text x="411" y="284" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" fill="#a6c9c5">BACKEND SYSTEMS</text>
+<text x="667" y="284" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" fill="#a6c9c5">PRODUCT OWNERSHIP</text>
+</svg>
