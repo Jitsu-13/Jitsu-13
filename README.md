@@ -1,100 +1,83 @@
-<h1 align="center">Hi 👋, I'm Sujit Yadav</h1>
-<h3 align="center">Founding Engineer — AI/ML · Backend · GenAI Systems</h3>
+# Sujit Yadav
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jitsu-13&label=Profile%20views&color=0e75b6&style=flat" alt="jitsu-13" />
-</p>
+**Co-founder, [Biosy AI](https://biosy.in/) · Founding Engineer · Applied AI & Backend Systems**
 
----
+I build products that turn fragmented information into something people can understand and use. My work spans family health records, enterprise identity and access, and M&A workflows—from data ingestion and backend architecture to AI features and evaluation.
 
-### 🧠 About Me
+I'm a mechanical engineering graduate from **IIT Patna**, a startup builder, and a hands-on engineer. Today, I'm co-founding **Biosy AI** and building enterprise AI systems at **eSphere / Cotelligent (TechDemocracy)**. Previously, I was a founding engineer at **Done Deal**.
 
-I build **AI-powered products that solve real business problems** — from zero to production.
+[Explore Biosy AI](https://biosy.in/) · [Portfolio](https://jitsu-13.github.io/) · [LinkedIn](https://www.linkedin.com/in/yadav-sujit-vijayee/) · [Email](mailto:sujit.v.yadav@gmail.com)
 
-As a **Founding Engineer at two startups**, I've architected GenAI systems, optimized data pipelines at scale, and shipped backend platforms handling millions of daily operations.
+## What I'm building
 
-- 🔭 Currently building at **[Cotelligent, A TechDemocracy Company](https://www.techdemocracy.com/)** — GenAI compliance systems, MLOps, and enterprise IAM analytics
-- 🚀 Previously at **Done Deal** — AI-powered M&A platform with NLP, vector search, and secure data rooms
-- 🎓 **B.Tech, IIT Patna** (2016–2020)
-- 📫 Reach me at **sujit.v.yadav@gmail.com**
-- 🌐 Portfolio: [jitsu-13.github.io](https://jitsu-13.github.io/)
+### Biosy AI — health records that families can use
+**Co-founder**
 
----
+A parent's medical history can be scattered across prescriptions, lab reports, hospital visits, and messages. We're building Biosy to help families bring that history together and understand it.
 
-### 🏗️ What I've Built
+My engineering work spans document ingestion and OCR, health timelines, document-grounded AI assistance in Hindi and English, family profiles, reminders, and an emergency health card. The product brings together a mobile experience, backend services, background processing, and cloud infrastructure.
 
-**@ Cotelligent (2025–Present)**
-- 🤖 GenAI enrichment layer converting complex IAM/permission data into compliance-ready narratives (~90% quality via RAG + LangChain + structured evaluation)
-- ⚙️ End-to-end MLOps pipeline: human feedback → labeled datasets → fine-tuning → staged releases — reducing manual overrides by **~75%**
-- 📊 Explainable risk scoring engine with regulatory signals, SoD conflicts, drift monitoring, and anomaly detection
-- 🚀 ETL optimization: **67% faster** extraction (60→20 mins) via parallel batch processing + CDC-based incremental loads
-- 🔧 Kafka event-driven processing + Redis caching (**50–80% speedups**) + Kubernetes deployments
+**Technical focus:** Python · FastAPI · PostgreSQL · Celery · Redis · AWS · React Native · retrieval-augmented generation
 
-**@ Done Deal (2023–2025)**
-- 🎯 Recommendation engine using vector databases & NLP for intelligent deal-matching
-- 🎙️ AI transcription & summarization — cut manual note-taking effort by **60%**
-- 🔐 Secure document management system (data room) with encryption & granular access controls
-- 📦 Scalable microservices architecture (Java, Spring Boot, Hibernate) for M&A platform operations
+[Visit Biosy AI →](https://biosy.in/)
 
----
+### eSphere / Cotelligent — making enterprise access understandable
+**Founding Engineer · 2025–present · Cotelligent, a TechDemocracy company**
 
-### 🛠️ Tech Stack
+Enterprise permissions are difficult to interpret across systems. I build services that normalize identity and entitlement data, explain access in plain language, and surface risk for the people requesting, approving, and reviewing it.
 
-**Languages & Core**
+- Built GenAI enrichment for identity and permission data, with evaluation datasets, prompt versioning, and regression checks.
+- Designed explainable risk scoring across permissions, entitlements, and users, including segregation-of-duties conflicts, dormancy, and anomalies.
+- Built ingestion and connector infrastructure to bring different enterprise systems into a unified schema.
+- Worked across batch processing, caching, event-driven services, monitoring, and release workflows.
 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![SQL](https://img.shields.io/badge/SQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+**Technical focus:** Java · Spring Boot / Spring Batch · Python · RAG · evaluation · Kafka · Redis
 
-**AI / ML / GenAI**
+### Done Deal — software for the M&A workflow
+**Founding Engineer · 2023–2025**
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+Built backend and AI capabilities for a platform connecting buyers and sellers of businesses.
 
-**Backend & Frameworks**
+- Developed buyer–seller matching using vector search and business information.
+- Built transcription, summarization, and document-processing workflows for deal information.
+- Delivered backend services for deal progression, access control, and secure document sharing.
 
-![Spring Boot](https://img.shields.io/badge/spring%20boot-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+**Technical focus:** Java · Spring Boot · Hibernate · MySQL · vector search · AWS
 
-**Data & Infrastructure**
+*These are summaries of my product and engineering contributions. Employer source code and customer data are not published here.*
 
-![Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+## How I approach engineering
 
-**Cloud & DevOps**
+I like owning the full path from a user's problem to a working system: defining the workflow, modeling the data, shipping the backend, and checking how the product behaves in practice.
 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+For AI features, I work on the surrounding engineering as well as the model: retrieval, context, evaluation datasets, feedback, observability, and failure handling. My current learning focus is **agent harnesses, evaluations, and reliable tool use**.
 
----
+## Tools I work with
 
-### 📜 Certifications
+| Area | Tools |
+| --- | --- |
+| Backend | Python, Java, FastAPI, Flask, Spring Boot, Spring Batch |
+| AI systems | RAG, LangChain, LangGraph, CrewAI, OpenAI APIs, fine-tuning, evaluation |
+| Data | PostgreSQL, MySQL, MongoDB, Redis, Milvus, Pinecone, Chroma |
+| Infrastructure | AWS, GCP, Docker, Kubernetes, Kafka, Celery, CI/CD |
+| Product interfaces | React, React Native |
 
-- 🎓 **Machine Learning Specialization** — Stanford Online
-- 🤖 **Foundation of Generative AI** — Udacity
-- 📋 **Foundations of Project Management** — Google
+## Earlier work & background
 
----
+Before software and AI, I co-founded an energy startup and worked on battery monitoring and telemetry. That experience continues to shape how I think about products, field constraints, and end-to-end ownership.
 
-### 🤝 Connect with Me
+**B.Tech, Mechanical Engineering — IIT Patna, 2016–2020**
 
-<p align="left">
-<a href="https://linkedin.com/in/yadav-sujit-vijayee" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-<a href="https://twitter.com/yvijayee" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40" /></a>
-<a href="https://www.kaggle.com/yadavsujitvijayee" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="Kaggle" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/sujit101" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="HackerRank" height="30" width="40" /></a>
-</p>
+My public repositories also include earlier projects from my transition into software:
 
----
+- [COVID-19 vaccination management API](https://github.com/Jitsu-13/Covid-19-Management-System) — Java and Spring Boot.
+- [Trip management API](https://github.com/Jitsu-13/Trip_Management_Rest_API) — backend workflows and data modeling.
+- [Auction management system](https://github.com/Jitsu-13/Auction_Management_System) — Java, JDBC, and MySQL.
+
+Outside work: cycling, badminton, table tennis, and hiking.
+
+## Let's connect
+
+I'm interested in applied AI, useful products for emerging markets, and working with people who enjoy building from the ground up.
+
+**[LinkedIn](https://www.linkedin.com/in/yadav-sujit-vijayee/) · [sujit.v.yadav@gmail.com](mailto:sujit.v.yadav@gmail.com)**
