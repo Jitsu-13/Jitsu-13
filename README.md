@@ -18,6 +18,8 @@ I'm the **co-founder of Biosy AI**, a **founding engineer at eSphere / Cotellige
 
 ## Building now: Biosy AI
 
+<a href="https://biosy.in/"><img src="assets/biosy-logo.png" width="72" alt="Biosy AI original logo" /></a>
+
 **Your health history. Organized. Understood. Yours.**
 
 A parent's medical history shouldn't be a search through paper folders and WhatsApp messages. We're building **[Biosy AI](https://biosy.in/)** to help families bring their records together and make sense of them.
@@ -47,24 +49,30 @@ Built AI and backend capabilities across the M&A workflow: buyer–seller matchi
 ## What holds my attention
 
 - **AI that can show its work.** Retrieval, source grounding, evaluation datasets, and feedback loops.
-- **Agents that can recover.** Tool use, context management, observability, and handling failures.
+- **Agents that can recover.** Agent harnesses, MCP, tool use, context and memory management, observability, and handling failures.
 - **Products people can actually use.** Family healthcare, Indian languages, and the constraints of everyday workflows.
 - **Ownership from idea to operation.** Product decisions, APIs, data models, background jobs, and deployment.
 
-<details>
-<summary><b>My engineering toolkit</b></summary>
+## Engineering toolkit
 
-| Layer | Tools |
+| Area | Tools & focus |
 | :--- | :--- |
-| AI & agents | LangChain, LangGraph, CrewAI, RAG, fine-tuning, evaluation |
-| Backend | Python, Java, FastAPI, Flask, Spring Boot, Spring Batch |
-| Data | PostgreSQL, MySQL, MongoDB, Redis, Milvus, Pinecone, Chroma |
-| Infrastructure | AWS, GCP, Docker, Kubernetes, Kafka, Celery, CI/CD |
-| Interfaces | React, React Native |
-
-</details>
+| **AI & agents** | LangChain, **LangGraph**, CrewAI, **MCP (Model Context Protocol)**, **Hermes Agent**, tool calling, multi-agent workflows |
+| **Retrieval & model adaptation** | RAG, embeddings, vector search, LoRA / QLoRA, prompt engineering |
+| **Reliability & harnesses** | **Agent harnesses**, evaluation datasets, regression checks, context and memory management, tracing, guardrails |
+| **Backend & APIs** | Python, Java, **Node.js**, FastAPI, Flask, Spring Boot, Spring Batch, REST APIs, OAuth 2.0, background jobs |
+| **Web, mobile & voice** | **React**, React Native, **Android apps**, JavaScript, HTML / CSS, Firebase, **speech-to-text (STT)**, **text-to-speech (TTS)** |
+| **Data & retrieval stores** | PostgreSQL, MySQL, MongoDB, Redis, Milvus, Pinecone, ChromaDB, FAISS |
+| **Cloud & delivery** | AWS, GCP, Docker, Kafka, Celery, CI/CD, monitoring and observability |
 
 ---
 
-**Building something in applied AI or healthcare?**  
+## Let's work together
+
+Open to **select freelance projects, technical consulting, and full-time opportunities** in applied AI, agent systems, and backend engineering. I enjoy helping teams move from an early idea to a working product, or improve the reliability of what they've already built.
+
+**AI & backend engineer · Biosy AI co-founder · IIT Patna**
+
+[Email](mailto:sujit.v.yadav@gmail.com) · **Mobile:** +91-9955529677 / +91-9816463358
+
 I'd like to compare notes. [Connect on LinkedIn](https://www.linkedin.com/in/yadav-sujit-vijayee/) or [send me an email](mailto:sujit.v.yadav@gmail.com).
